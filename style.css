@@ -1,0 +1,7 @@
+.nav__ul a:hover {
+background-color: rgb(5, 126, 156);
+color: rgb(197, 0, 208);
+padding: 8px;
+border-radius: 5px;
+transition: 0.5s;
+}

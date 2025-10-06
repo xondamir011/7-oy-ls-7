@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telefon orqali kirish</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css"/>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-300 flex items-center justify-center h-screen">
+
+  <div class="bg-white shadow-lg rounded-xl p-8 w-80 text-center flex flex-col gap-4">
+    <h1 class="text-2xl font-bold text-blue-600">📱Telefon orqali kirish</h1>
+
+    <input id="phoneInput" 
+           type="text" 
+           placeholder="+998  _  " 
+           class="input input-bordered w-full text-center" 
+           maxlength="13">
+
+    <button id="phoneLoginBtn" class="btn btn-primary w-full">Kirish</button>
+
+    <p id="phoneError" class="text-red-600 text-sm font-semibold"></p>
+
+    <a href="logout.html" class="text-blue-500 underline text-sm mt-2">← Email orqali kirishga qaytish</a>
+  </div>
+
+    <script src="kirish.js"></script>
+</body>
+</html>

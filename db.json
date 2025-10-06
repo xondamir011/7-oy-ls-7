@@ -1,0 +1,17 @@
+{
+    "hayvonlar":[
+        {
+        "name": "Xondamir" ,
+        "password" : "xondamir01" ,
+        "email": "xondamirmadaliyev1@gmail.com"
+        }
+    ],
+    "telefonlar": [
+     {
+        "phone": "+998991234567"
+     } ,
+     {
+        "phone":"+998931234567"
+     }
+    ]
+}

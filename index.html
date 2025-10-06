@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css"/>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+ <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-400">
+    
+  <div class="navbar bg-base-100 shadow-sm bg-slate-300">
+    <img src="shop-logo-icon-vector_376476-102.jpg" alt="" width="50" class="rounded-md">
+   <div class="flex-1">
+     <a href="https://marsit.uz/" class="btn btn-ghost text-xl">Terabit_uz shop</a>
+   </div>
+     <label class="input w-70">
+          <svg class="h-[1em] opacity-70" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <g
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              stroke-width="2.5"
+              fill="none"
+              stroke="currentColor"
+              >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </g>
+        </svg>
+        <input id="searchInput" type="search" required placeholder="Search"/>
+    </label>
+  <div class="flex-none">
+      <div class="dropdown dropdown-end">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+              <div id="cartItems" class="indicator">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> </svg>
+          <span class="badge badge-sm indicator-item">0</span>
+        </div>
+      </div>
+      <div
+        tabindex="0"
+        class="card card-compact dropdown-content bg-base-100 z-1 mt-3 w-52 shadow">
+
+        <div class="card-body">
+          <span class="text-lg font-bold">0 Mahsulotlar</span>
+          <span class="text-info">Jami: $0</span>
+        </div>
+      </div>
+    </div>
+    <div class="dropdown dropdown-end">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+        <div class="w-10 rounded-full">
+          <img alt="" src="XM.jpg"/>
+        </div>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li>
+          <a href="profil.html" class="justify-between">
+            Profile
+            <span class="badge">New</span>
+          </a>
+        </li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="logout.html">Logout</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="grid grid-cols-4 gap-4 mt-15 text-center">
+  <div class="cursor-pointer">
+    <img src="formalogo.webp" alt="" class="w-18 h-18 mx-auto rounded-full">
+    <p class="categoryButtons text-2xl mt-2 text-fuchsia-700">Formalar</p>
+  </div>
+  <div class="cursor-pointer">
+    <img src="butsilogo.jpg " alt="" class="w-18 h-18 mx-auto rounded-full">
+    <p class="text-2xl mt-2 text-yellow-400">Butsilar</p>
+  </div>
+  <div class="cursor-pointer">
+    <img src="arsenalkepka.jpeg" alt="" class="w-18 h-18 mx-auto rounded-full">
+    <p class="text-2xl mt-2 text-green-700">Kepkalar</p>
+  </div>
+  <div class="cursor-pointer">
+    <img src="aksesuarlogo.avif" alt="" class="w-18 h-18 mx-auto rounded-full">
+    <p class="text-2xl mt-2 text-blue-700">Aksesuarlar</p>
+  </div>
+</div>
+
+  <main class="mr-10 mb-1">
+   <div class="otasi flex gap-5">   
+       <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="barca.jpg"
+               alt="Futbolkasi"/>
+            </figure>
+            <div id="cardContainer" class="card-body">
+                <h2 class="card-title">Barcelona 25/26 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+     <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="realmadrid.avif"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Real Madrid 2025/26 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+     <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="mt-3"
+               src="raphinha_ballondor.jpg"
+               alt=""/>
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Ballondor</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">105$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img
+               src="kepka.man.city.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Man.city kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">25$ Buy Now</button>
+    </div>
+  </div>
+ </div>
+</div>
+    
+<div class="otasi2 flex gap-5">
+  <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="ukss-image-manchester-city-2022-23-home-shirt-rodri-16-13033.webp"
+               alt="" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Manchester City 22/23 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img class="mt-3"
+               src="Cr2008kits.jpg"
+               alt=""/>
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Manchester United 2008 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">120$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="Bale11.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Real Madrid 2017/18 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">120$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="PSG2023.jpg"
+               alt="" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">PSG 2022/23 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+  </div>
+  <div class="otasi3 flex gap-5">
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="images.jpeg"
+               alt="" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Galatasaray 2025 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="ukss-image-fenerbahce-2011-12-home-shirt-alex-10-12325.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Fenerbahche 2020/21 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="inter_milan.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Inter Milan 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="11_f1d3f848-df8d-4cc2-a7bb-984326691138.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Ac Milan 2007 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">150$ Buy Now</button>
+    </div>
+   </div>
+ </div>
+</div>
+
+ <div class="otasi4 flex gap-5">
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="C4F3DB27-1D26-4E60-8AC4-7BD8914A85C2.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Barcelona 2014/15 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">150$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="inter_miami Messi.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Inter Miami 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="Al-Nassr-Ronaldo-Home-Kit-23-24-1.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Al Nassr 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+ <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img
+               src="liverpool_kepka.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Liverpool kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">40$ Buy Now</button>
+     </div>
+   </div>
+ </div>
+</div>
+ <div class="otasi5 flex gap-5">
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img class="mt-8"
+               src="palmer.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Chelsea 2025/26 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+<div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="saka.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Arsenal 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+<div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="salah.avif"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Liverpool 2025/26 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+    </div>
+ </div>
+</div>
+
+<div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Butsilar">
+           <figure>
+               <img class="w69 mt-5"
+               src="pumabutsa.png"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Puma butsi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">180$ Buy Now</button>
+      </div>
+    </div>
+  </div>  
+ </div>
+ 
+ <div class="otasi6 flex gap-5">
+  <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="lamineyamal.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Spain 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+      </div>
+    </div>
+  </div>  
+
+  <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="ardaguller.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Turkey 2024/25 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+      </div>
+    </div>
+  </div>  
+
+  <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="green_raphinhakits.avif"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Barcelona 2024/25 green kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+      </div>
+    </div>
+  </div>  
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Formalar">
+           <figure>
+               <img
+               src="dembele.avif"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">PSG 2025/26 kits</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">100$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+ </div>
+
+<div class="otasi7 flex gap-5">
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Butsilar">
+           <figure>
+               <img
+               src="nike.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Nike butsi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">180$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+      <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Butsilar">
+           <figure>
+               <img
+               src="f50.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Adidas F50</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">180$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+      <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-52 mt-6"
+               src="71bmqmxiZEL._AC_SL1500_.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Goalkepper qo'lqopi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">10$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+      <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-96 mt-15"
+               src="PUMA-pilkarskie-getry-skarpety-sportowe-roz-39-42.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Puma getri</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">20$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+  </div>
+
+   <div class="otasi8 flex gap-5">
+     <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img class="w-52 mt-6"
+               src="brasilkepka.jpeg"
+               alt="Shoes"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Brasil kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">20$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img class="w-52 mt-6"
+               src="madridkepka.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Real Madrid kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">20$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img class="w-48"
+               src="ygod0kfzi36eb9p9qnt6jdiqwvtdiuip.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Barcelona kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">10$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-52 mt-6"
+               src="laliga kubog.jpeg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">LaLiga kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">210$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+ </div>
+
+ <div class="otasi9 flex gap-5">
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-65 mt-10"
+               src="wckubog.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Jahon chempionati kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">210$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img class="w-78 mt-15"
+               src="juventuskepka.png"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Juventus kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">20$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-78 mt-6"
+               src="Aplkubog.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Premierliga kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">210$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+    <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Kepkalar">
+           <figure>
+               <img class="w-52 mt-23"
+               src="bayernkepka.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Bavariya kepka</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">20$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+ </div>
+
+<div class="otasi10 flex gap-5">
+  <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-60 mt-6"
+               src="oltinbutsa.webp"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Oltin butsa</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">205$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-69 mt-6"
+               src="ucl.png"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Chempionlar ligasi kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">210$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-55 mt-12"
+               src="bundesliga.kubog.jpg"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Bundesliga kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">210$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+
+   <div class="card bg-base-100 w-96 shadow-2xl mt-20 ml-10" data-category="Aksesuarlar">
+           <figure>
+               <img class="w-69 mt-10"
+               src="goalppergoldentrophy.avif"
+               alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Darvozabon oltin kubogi</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+        <button class="btn btn-primary">205$ Buy Now</button>
+       </div>
+     </div>
+   </div>
+</div>
+
+  <footer class="mt-10 flex justify-center gap-10">
+   <a href="https://space.marsit.uz/"><img class="w-36 rounded-3xl" src="shop-logo-icon-vector_376476-102.jpg"></a> 
+    <nav class="nav__ul flex items-center gap-10">
+    <a href="https://t.me/mars_it_school"><img src="telegram.png" alt=""></a>   
+    <a href="https://www.youtube.com/"><img src="Youtube.png" alt=""></a>  
+    <a href="https://www.instagram.com/"><img src="Instagram.png" alt=""></a>  
+   </nav>
+    <div class="text-white text-xl text-center mt-3">
+      <ul>
+           <li>Katalog:</li>
+           <li>Mijozlarimiz soni:</li>
+           <li>Murojat uchun:</li>
+          </ul>
+        </div>
+        
+        <div class="text-white text-xl mt-3">
+          <ul>
+            <li>Shopping</li>
+            <li>10mln +</li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&hl=ru">+998-99-055-75-86</a></li>
+          </ul>
+        </div>
+    </footer>
+   </main>
+
+   <script src="script.js"></script>
+</body>
+</html>
